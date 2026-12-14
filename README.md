@@ -10,17 +10,17 @@ is an example input dataset.
 
 
 
-\### Build requirements
+### Build requirements
 
 
 
-\- JDK 22
+- JDK 22
 
-\- OpenCSV 5.9
+- OpenCSV 5.9
 
-\- Apache Commons Lang 3.18.0
+- Apache Commons Lang 3.18.0
 
-\- JFreeChart
+- JFreeChart
 
 
 
